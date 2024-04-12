@@ -2,10 +2,10 @@ A aplicação pode ser executada localmente, através do navegador de sua prefer
 
 Vamos apresentar aqui como configurar o servidor web local para fornecer aos usuários de sua rede, sendo similar o procedimento em hospedagens compartilhadas.
 
-## HTTPS
+### HTTPS
 Devido ao fato de os leitores faciais não suportarem o protocolo HTTPS, **NÃO** deve ser habilitada a aplicação em um servidor com SSL.
 
-### Instalação
+## Instalação
 Pode-se baixar o servidor web de sua preferência, aqui vamos mostrar a configuração usando o [MiniWeb](https://sourceforge.net/projects/miniweb/) ou o [Rebex Tiny Web Server](https://www.rebex.net/).
 
 Primeiramente, baixe o [arquivo ZIP do repositório](https://github.com/daleffe/avicam-face-manager/archive/refs/heads/main.zip) e descompacte em sua pasta de preferência:
@@ -26,8 +26,8 @@ Copie, igualmente, o conteúdo da pasta recém baixada, conforme a imagem abaixo
 
 Ao final, inicie o serviço.
 
-### Testes
-Por padrão o *MiniWeb** trabalha na porta _8000_:
+## Testes
+Por padrão o **MiniWeb** trabalha na porta _8000_:
 
 ![image](https://github.com/daleffe/avicam-face-manager/assets/6420032/76b602b8-030d-41f3-87b0-0d9b1ea9810c)
 
